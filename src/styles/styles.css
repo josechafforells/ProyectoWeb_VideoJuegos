@@ -11,7 +11,21 @@
 body {
     background: #132652;
     color: white;
-    font-family: Arial, sans-serif;
+
+    /* Configuración tipográfica general */
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.5;
+
+    /* Mejorar la visualización de las fuentes */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+/* Unificar tipografía de controles */
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
 }
 
 a {
