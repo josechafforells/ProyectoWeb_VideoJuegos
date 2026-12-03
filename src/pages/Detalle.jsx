@@ -157,8 +157,10 @@ export default function Detalle() {
             <h2><i className="fa-solid fa-circle-play"></i> Video</h2>
             <div className="det-video">
               <iframe
-                src={juego.video}
-                title={juego.titulo}
+                src={d.video}
+                title={d.titulo}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
               ></iframe>
             </div>
