@@ -144,13 +144,21 @@
 /* Video responsive 16:9 */
 .det-video {
     position: relative;
+    width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
     border-radius: 14px;
     border: 1px solid #35445d;
     background: #000000;
 }
-.det-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.det-video iframe {
+    position: absolute;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    border: 0;
+}
 
 /* Ficha técnica */
 .det-ficha { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
