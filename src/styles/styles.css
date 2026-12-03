@@ -167,6 +167,43 @@ hr {
     font-size: 1.2rem;
 }
 
+.home-search {
+    max-width: 620px;
+    margin: 30px auto 0;
+    text-align: left;
+}
+
+.home-search label {
+    display: block;
+    margin-bottom: 8px;
+    color: #e4e7de;
+    font-weight: 700;
+}
+
+.home-search-input {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 16px;
+    border: 1px solid #62e6a7;
+    border-radius: 10px;
+    background: #202a3b;
+    color: #62e6a7;
+}
+
+.home-search-input input {
+    width: 100%;
+    padding: 14px 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: white;
+    font: inherit;
+}
+
+.home-search-input input::placeholder {
+    color: #c5cad3;
+}
 
 /* =====================================
    SECCIÓN DE JUEGOS
@@ -186,7 +223,7 @@ hr {
 
 .games-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 30px;
 }
 
